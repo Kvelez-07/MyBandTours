@@ -1,0 +1,33 @@
+﻿@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Login</title>
+    <link href="~/Content/lib/bootstrap.min.css" rel="stylesheet" />
+    <script src="~/Scripts/lib/jquery-3.7.1.min.js"></script>
+    <script src="~/Scripts/js/scripts.js"></script>
+    <link href="~/Content/css/Login.css" rel="stylesheet" />
+</head>
+<body>
+    <header>
+        <h1>Login</h1>
+    </header>
+    <div class="login-container">
+        <div class="form-group">
+            <label for="username">Username:</label>
+            <input type="text" id="username" name="username" placeholder="Username" />
+        </div>
+        <div class="form-group">
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" placeholder="Password" />
+        </div>
+
+        <button class="btn btn-outline-success" onclick="UserLogin()">Login</button>
+        @Html.ActionLink("Back", "Home", "BandTours", null, new { @class = "btn btn-outline-info" })
+    </div>
+</body>
+</html>

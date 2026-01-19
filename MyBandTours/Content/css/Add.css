@@ -1,0 +1,87 @@
+﻿/* Add.css */
+
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+}
+
+.add-band-tour {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 90%;
+    max-width: 600px;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+    header img {
+        width: 100%;
+        max-width: 150px;
+    }
+
+.session-section {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.action-buttons {
+    display: flex;
+    justify-content: flex-start;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+    .action-buttons .btn {
+        padding: 10px 20px;
+    }
+
+.tour-add-bar {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 15px;
+    width: 100%;
+}
+
+    .tour-add-bar label {
+        font-weight: bold;
+        text-align: right;
+        padding-right: 10px;
+    }
+
+    .tour-add-bar input[type="text"],
+    .tour-add-bar input[type="date"],
+    .tour-add-bar input[type="time"] {
+        padding: 8px;
+        border: 1px solid #ddd;
+        border-radius: 4px;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+button.btn-outline-secondary {
+    margin-top: 20px;
+    align-self: center;
+    padding: 10px 20px;
+}

@@ -1,0 +1,41 @@
+﻿
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Delete</title>
+    <link href="~/Content/lib/bootstrap.min.css" rel="stylesheet" />
+    <script src="~/Scripts/lib/jquery-3.7.1.min.js"></script>
+    <script src="~/Scripts/js/scripts.js"></script>
+    <link href="~/Content/css/Delete.css" rel="stylesheet" />
+</head>
+<body>
+    <div class="band-tour-delete">
+        <header>
+            @if (Session["Username"] != null)
+            {
+                <div class="session-section">
+                    <span>User: @Session["Username"]</span> |
+                    @Html.ActionLink("Logout", "Logout", "Users", new { area = "" }, new { @class = "btn btn-outline-warning" })
+                </div>
+            }
+            <img src="~/Content/img/logo.png" />
+        </header>
+
+        <div class="action-buttons">
+            @Html.ActionLink("Back", "AdminDashboard", "BandTours", new { area = "" }, new { @class = "btn btn-outline-primary" })
+        </div>
+
+        <div class="tour-search-bar">
+            <label for="concertCode">Concert Code:</label>
+            <input type="text" id="concertCode" name="concertCode" placeholder="Concert Code" />
+            <button class="btn btn-outline-danger" onclick="DeleteConcert()">Delete</button>
+        </div>
+    </div>
+</body>
+</html>

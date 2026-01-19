@@ -1,0 +1,84 @@
+﻿/* Delete.css */
+
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+}
+
+.band-tour-delete {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 90%;
+    max-width: 500px;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+    header img {
+        width: 100%;
+        max-width: 150px;
+    }
+
+.action-buttons {
+    display: flex;
+    justify-content: flex-start;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+    .action-buttons .btn {
+        padding: 10px 20px;
+    }
+
+.tour-search-bar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    margin-top: 20px;
+}
+
+    .tour-search-bar label {
+        font-weight: bold;
+        color: #333;
+        padding-right: 10px;
+    }
+
+    .tour-search-bar input[type="text"] {
+        padding: 8px;
+        border: 1px solid #ddd;
+        border-radius: 4px;
+        width: 100%;
+        max-width: 250px;
+        box-sizing: border-box;
+    }
+
+button.btn-outline-danger {
+    padding: 10px 20px;
+    color: #dc3545;
+    border-color: #dc3545;
+}
+
+    button.btn-outline-danger:hover {
+        background-color: #dc3545;
+        color: #fff;
+    }
